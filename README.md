@@ -1,16 +1,12 @@
-## Hi there 👋
+# Rithvik | Software Developer
+### MSc Data Science (Distinction)
 
-<!--
-**rithvikv31-boop/rithvikv31-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 **Current Role:** Software Developer Trainee at Nimblix.
+- 🌱 **Learning Path:** Django & High-Scale Web Architecture.
+- 📊 **Technical Background:** Specializing in Data-driven logic and Python.
+- ⚡ **Goal:** Building clean, efficient, and sovereign technical solutions.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Skills
+- **Languages:** Python, SQL
+- **Frameworks:** Django (Training in progress)
+- **Domain:** Data Science, Mathematical Modeling
